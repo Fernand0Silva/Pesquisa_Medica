@@ -19,5 +19,5 @@ Este projeto usa Streamlit para criar uma plataforma interativa que ajuda pesqui
 
 1. Clone o repositório:
 ```bash
-git clone 
+git clone https://github.com/Fernand0Silva/Pesquisa_Medica.git
 cd 
